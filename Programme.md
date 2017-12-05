@@ -12,8 +12,9 @@ The following is a draft programme only, please check back soon for updated deta
 
 
 ### Day 2: Seminar & Collaborative Workshop
-(TBC)     
+    
 AIM: To identify a range of collaborative projects that push the frontiers of Sports Research in Australia.
+(TBC)    
 
 | Start | End     | Activity    |
 | :---- | :------ | :---------- |
