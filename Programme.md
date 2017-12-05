@@ -9,9 +9,7 @@ The following is a draft programme only, please check back soon for updated deta
 |12:00 |12:45| Lunch Break |   
 |12:45 | 14:00| Tutorial |  
 
-| Start | End     | Activity    |
-| :---- | :------ | :---------- |
-| 9:00  | 10:00 | High level direction of national/state research priorities in sports/data |
+
 
 ### Day 2: Seminar & Collaborative Workshop
 (TBC)     
