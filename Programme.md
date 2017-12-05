@@ -1,13 +1,15 @@
 The following is a draft programme only, please check back soon for updated details.   
 
 ### day 1: Short course - Introduction to Modern Data Analytics in R
-(TBC)
-10:00 - 12:00 Tutorial 
-12:00 - 12:45 Lunch Break 
-12:45 - 14:00 Tutorial  
+(TBC)   
+| Start | End | Activity | 
+| :-----|:-----|:--------| 
+| 10:00 | 12:00 | Tutorial 
+|12:00 |12:45| Lunch Break |
+|12:45 | 14:00| Tutorial  |
 
 ### Day 2: Seminar & Collaborative Workshop
-(TBC)
+(TBC)     
 AIM: To identify a range of collaborative projects that push the frontiers of Sports Research in Australia.
 
 | Start | End     | Activity    |
