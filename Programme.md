@@ -17,10 +17,9 @@ AIM: To identify a range of collaborative projects that push the frontiers of Sp
 (TBC)    
 
 | Start | End     | Activity    |
-| :---- | :------ | :---------- |
+| :---- | :------ | :-----------------------------------------------------------------------|
 | 9:00  | 10:00 | High level direction of national/state research priorities in sports/data |
-| 10:00 | 11:00 | Research Presentations|
-| | |examples of innovative analysis of data, showcase maths/stats in sports |
+| 10:00 | 11:00 | Research Presentations - examples of innovative analysis of data, showcase maths/stats in sports|
 | 11:00 | 12:00 | Workshop – develop detailed problems from high level direction |
 | 12:00 | 13:00 | Lunch |
 | 13:00 | 14:00 |  Research presentations (continued from morning session) |
