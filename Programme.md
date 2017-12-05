@@ -2,6 +2,7 @@ The following is a draft programme only, please check back soon for updated deta
 
 ### day 1: Short course - Introduction to Modern Data Analytics in R
 (TBC)   
+
 | Start | End | Activity |    
 | :---- |:---- |:------- |       
 | 10:00 | 12:00 | Tutorial |   
