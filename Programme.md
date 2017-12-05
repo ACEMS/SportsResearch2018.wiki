@@ -3,10 +3,14 @@ The following is a draft programme only, please check back soon for updated deta
 ### day 1: Short course - Introduction to Modern Data Analytics in R
 (TBC)   
 | Start | End | Activity |    
-| :-----|:-----|:--------|    
-| 10:00 | 12:00 | Tutorial |
-|12:00 |12:45| Lunch Break |
-|12:45 | 14:00| Tutorial  |
+| :---- |:---- |:------- |       
+| 10:00 | 12:00 | Tutorial |   
+|12:00 |12:45| Lunch Break |   
+|12:45 | 14:00| Tutorial |  
+
+| Start | End     | Activity    |
+| :---- | :------ | :---------- |
+| 9:00  | 10:00 | High level direction of national/state research priorities in sports/data |
 
 ### Day 2: Seminar & Collaborative Workshop
 (TBC)     
