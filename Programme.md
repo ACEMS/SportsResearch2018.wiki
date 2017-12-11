@@ -17,7 +17,7 @@ AIM: To share cutting edge methods in resilience research and explore challenges
 
 | Start | End     | Activity    |
 | :---- | :------ | :-----------------------------------------------------------------------|
-| | |Overview of objective for the day |
+| | |Overview of objective for the day - Resilience and Funding |
 |||Presentations - 45 min X 2 (1: methods for n = 1, 2: methods for  n= 10|
 ||| Workshop Session |
 |||Lunch|
