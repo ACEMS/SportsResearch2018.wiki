@@ -21,11 +21,11 @@ AIM: To share cutting edge methods in resilience research and explore challenges
 |8:15|8:30|Registration Open and coffee available|
 |8:30| 8:45 |Overview of objective for the day - Resilience and Funding |
 |8:45|9:45|Keynote Presentation: Turing Institute guest|
-|9:45|10:30|Session 1: methods for n = 1 
+|9:45|10:30|SESSION 1: methods for n = 1 
 |||Pres 1: Example of current best practice|
 ||| Pres 2: Current Challenges |
 |10:30|10:45|Morning Tea |
-|10:45|11:30|Session 2: methods for  n > 10 |
+|10:45|11:30|SESSION 2: methods for  n > 10 |
 |||Pres 1: Example of current best practice|
 ||| Pres 2: Current Challenges |
 |11:30|12:30| Workshop Session |
