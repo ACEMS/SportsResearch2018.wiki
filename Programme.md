@@ -5,9 +5,9 @@ The following is a draft programme only, please check back soon for updated deta
 
 | Start | End | Activity |    
 | :---- |:---- |:------- |       
-| 10:00 | 12:00 | Tutorial |   
+| 9:00 | 12:00 | Tutorial |   
 |12:00 |12:45| Lunch Break |   
-|12:45 | 14:00| Tutorial |  
+|12:45 | 15:00| Tutorial |  
 
 
 
