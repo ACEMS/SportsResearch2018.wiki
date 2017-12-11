@@ -21,7 +21,7 @@ AIM: To share cutting edge methods in resilience research and explore challenges
 |||Presentations - 45 min X 2 (1: methods for n = 1, 2: methods for  n= 10|
 ||| Workshop Session |
 |||Lunch|
-|||Presentations - 45 min X 2 (3: methods for n = big, 4: TBC) |
+|||Presentations - 45 min X 2 (3: methods for n = big, 4: Keynote Presentation) |
 ||| Workshop Session |
 ||| Wrap-up|
 ||| Special Interest Group: Developing funding application |
