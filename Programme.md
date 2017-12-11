@@ -2,7 +2,7 @@ The following is a draft programme only, please check back soon for updated deta
 
 ### day 1: Short course 
 (TBC)   
-*Stream 1:  Introduction to Data Analytics in R - Tidyverse*   
+#### Stream 1:  Introduction to Data Analytics in R - Tidyverse   
 
 | Start | End | Activity |    
 | :---- |:---- |:------- |       
@@ -11,7 +11,7 @@ The following is a draft programme only, please check back soon for updated deta
 |12:45 |15:00| Tutorial |  
 |17:00|19:00|Keynote Speaker, (coach, manager or sports scientist that uses stats) light refreshment & networking|
 
-*Stream 2: Overview of new methods for sports research - (TBC neural networks, Decision trees, machine learning & Bayesian methods) *   
+#### Stream 2: Overview of new methods for sports research - (TBC neural networks, Decision trees, machine learning & Bayesian methods)   
 
 | Start | End | Activity |    
 | :---- |:---- |:------- |       
