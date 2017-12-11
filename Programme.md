@@ -17,7 +17,7 @@ The following is a draft programme only, please check back soon for updated deta
 AIM: To share cutting edge methods in resilience research and explore challenges and current gaps in this area.     
 
 | Start | End     | Activity    |
-| :---- | :------ | :-----------------------------------------------------------------------|
+| :---- | :------ | :----------------------------------------------------------------------------|
 |8:15|8:30|Registration Open and coffee available|
 |8:30| |Overview of objective for the day - Resilience and Funding |
 |||Presentations - 45 min X 2 (1: Keynote Presentation 2: methods for n = 1,|
