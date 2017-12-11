@@ -13,16 +13,18 @@ The following is a draft programme only, please check back soon for updated deta
 
 ### Day 2: Seminar & Collaborative Workshop
     
-AIM: To identify a range of collaborative projects that push the frontiers of Sports Research in Australia.
-(TBC)    
+AIM: To share cutting edge methods in resilience research and explore challenges and current gaps in this area.     
 
 | Start | End     | Activity    |
 | :---- | :------ | :-----------------------------------------------------------------------|
-| 9:00  | 10:00 | High level direction of national/state research priorities in sports/data |
-| 10:00 | 11:00 | Research Presentations - examples of innovative analysis of data, showcase maths/stats in sports|
-| 11:00 | 12:00 | Workshop – develop detailed problems from high level direction |
-| 12:00 | 13:00 | Lunch |
-| 13:00 | 14:00 |  Research presentations (continued from morning session) |
-| 14:00 | 15:00 | Workshop (continued from morning session)|
-| 15:00 | 16:00 | Wrap-up – scoping projects, next steps |
+| | |Overview of objective for the day |
+|||45 min presentations X 2 (1: methods for n = 1, 2: methods for  n= 10|
+||| workshop session |
+|||Lunch|
+|||45 min sessions X 2 (methods for n = large) |
+||| workshop session |
+||| Wrap up|
+||| Special interest group - Developing funding applications |
+
+
 
