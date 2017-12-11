@@ -24,7 +24,7 @@ AIM: To share cutting edge methods in resilience research and explore challenges
 |||Presentations - 45 min X 2 (3: methods for n = big, 4: Keynote Presentation) |
 ||| Workshop Session |
 ||| Wrap-up|
-||| Special Interest Group: Developing funding application |
+||| Special Interest Group: Push forward with ARC application - Enhancing the performanc and resilience of sportspeople. |
 
 
 
