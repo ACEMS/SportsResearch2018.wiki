@@ -17,11 +17,12 @@ AIM: To share cutting edge methods in resilience research and explore challenges
 
 | Start | End     | Activity    |
 | :---- | :------ | :-----------------------------------------------------------------------|
-| | |Overview of objective for the day - Resilience and Funding |
-|||Presentations - 45 min X 2 (1: methods for n = 1, 2: methods for  n= 10|
+|8:15|8:30|Registration Open and coffee available|
+|8:30| |Overview of objective for the day - Resilience and Funding |
+|||Presentations - 45 min X 2 (1: Keynote Presentation 2: methods for n = 1,|
 ||| Workshop Session |
 |||Lunch|
-|||Presentations - 45 min X 2 (3: methods for n = big, 4: Keynote Presentation) |
+|||Presentations - 45 min X 2 (3: methods for  n= 10, 4: methods for n = big) |
 ||| Workshop Session |
 ||| Wrap-up|
 ||| Special Interest Group: Push forward with ARC application - Enhancing the performanc and resilience of sportspeople. |
