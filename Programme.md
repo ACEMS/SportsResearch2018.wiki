@@ -7,8 +7,8 @@ The following is a draft programme only, please check back soon for updated deta
 | :---- |:---- |:------- |       
 | 9:00 | 12:00 | Tutorial |   
 |12:00 |12:45| Lunch Break |   
-|12:45 | 15:00| Tutorial |  
-|17:00|19:00|Keynote Speaker, light refreshment & networking|
+|12:45 |15:00| Tutorial |  
+|17:00|19:00|Keynote Speaker, (coach, manager or sports scientist that uses stats) light refreshment & networking|
 
 
 
@@ -20,14 +20,13 @@ AIM: To share cutting edge methods in resilience research and explore challenges
 | :---- | :------ | :----------------------------------------------------------------------------|
 |8:15|8:30|Registration Open and coffee available|
 |8:30| 8:45 |Overview of objective for the day - Resilience and Funding |
-|8:45|9:45|Keynote Presentation|
-|9:45|10:30|Presentations 1: methods for n = 1   |
+|8:45|9:45|Keynote Presentation: Turing Institute guest|
+|9:45|10:30|Session 1: methods for n = 1 (Pres 1: Example of current best practice, Pres 2: Current Challenges ) |
 |10:30|10:45|Morning Tea |
-|10:45|11:30|Presentation 2: methods for  n= 10 (Lachlan tbc) |
+|10:45|11:30|Session 2: methods for  n > 10 (Pres 1: Example of current best practice, Pres 2: Current Challenges ) |
 |11:30|12:30| Workshop Session |
-|12:30 |1:15|Lunch|
-|1:15|2:00|Presentation 3: methods n = 100s|
-|2:00|2:45|Presentation 4: methods for n = big |
+|12:30 |1:15|Lunch||
+|2:00|2:45|Presentation 3: methods for n = big (Pres 1: Example of current best practice, Pres 2: Current Challenges )|
 |2:45|3:00|Afternoon Tea|
 |3:00|3:45| Workshop session & wrap-up|
 |3:45|4:45| Special Interest Group: Pushing forward with ARC application - Enhancing the performance and resilience of sportspeople. |
