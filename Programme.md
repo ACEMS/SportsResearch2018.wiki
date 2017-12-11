@@ -1,8 +1,8 @@
 The following is a draft programme only, please check back soon for updated details.   
 
-### day 1: Short course - Introduction to Modern Data Analytics in R
+### day 1: Short course 
 (TBC)   
-
+*Stream 1:  Introduction to Data Analytics in R - Tidyverse*
 | Start | End | Activity |    
 | :---- |:---- |:------- |       
 | 9:00 | 12:00 | Tutorial |   
@@ -10,6 +10,13 @@ The following is a draft programme only, please check back soon for updated deta
 |12:45 |15:00| Tutorial |  
 |17:00|19:00|Keynote Speaker, (coach, manager or sports scientist that uses stats) light refreshment & networking|
 
+*Stream 2: Overview of new methods for sports research - (TBC neural networks, Decision trees, machine learning & Bayesian methods) *
+| Start | End | Activity |    
+| :---- |:---- |:------- |       
+| 9:00 | 12:00 | Tutorial |   
+|12:00 |12:45| Lunch Break |   
+|12:45 |15:00| Tutorial |  
+|17:00|19:00|Keynote Speaker, (coach, manager or sports scientist that uses stats) light refreshment & networking|
 
 
 ### Day 2: Seminar & Collaborative Workshop
