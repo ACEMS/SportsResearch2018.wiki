@@ -8,6 +8,7 @@ The following is a draft programme only, please check back soon for updated deta
 | 9:00 | 12:00 | Tutorial |   
 |12:00 |12:45| Lunch Break |   
 |12:45 | 15:00| Tutorial |  
+|17:00|19:00|Keynote Speaker + networking|
 
 
 
