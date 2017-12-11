@@ -21,15 +21,21 @@ AIM: To share cutting edge methods in resilience research and explore challenges
 |8:15|8:30|Registration Open and coffee available|
 |8:30| 8:45 |Overview of objective for the day - Resilience and Funding |
 |8:45|9:45|Keynote Presentation: Turing Institute guest|
-|9:45|10:30|Session 1: methods for n = 1 (Pres 1: Example of current best practice, Pres 2: Current Challenges ) |
+|9:45|10:30|Session 1: methods for n = 1 
+|||Pres 1: Example of current best practice|
+||| Pres 2: Current Challenges |
 |10:30|10:45|Morning Tea |
-|10:45|11:30|Session 2: methods for  n > 10 (Pres 1: Example of current best practice, Pres 2: Current Challenges ) |
+|10:45|11:30|Session 2: methods for  n > 10 |
+|||Pres 1: Example of current best practice|
+||| Pres 2: Current Challenges |
 |11:30|12:30| Workshop Session |
 |12:30 |1:15|Lunch||
-|2:00|2:45|Presentation 3: methods for n = big (Pres 1: Example of current best practice, Pres 2: Current Challenges )|
-|2:45|3:00|Afternoon Tea|
-|3:00|3:45| Workshop session & wrap-up|
-|3:45|4:45| Special Interest Group: Pushing forward with ARC application - Enhancing the performance and resilience of sportspeople. |
+|1:15|2:00|SESSION 3: methods for n = big|
+|||Pres 1: Example of current best practice|
+|||Pres 2: Current Challenges |
+|2:00|2:45| Workshop Session & wrap up |
+|2:45|3:00| Afternoon Tea|
+|3:00|4:00| Special Interest Group: Pushing forward with ARC application - Enhancing the performance and resilience of sportspeople. |
 
 
 
