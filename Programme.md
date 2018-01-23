@@ -1,7 +1,8 @@
 The following is a draft programme only, please check back soon for updated details.   
 
 ### day 1: Short Course - Modern Methods in Sports Statistics   
-details coming 
+details coming   
+
 | Start | End | Activity |    
 | :---- |:---- |:------- |       
 | 8:30| 8:45 | Introduction (Kerrie Mengersen)|
