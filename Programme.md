@@ -14,7 +14,7 @@ details coming
 |||Practice in R|
 |12:30 |1:30| Lunch |
 |1:30|3:00| Session 3: Hierarchical Models (Chris Drovandi)|
-||| Practical Session|
+||| Practice in R|
 |3:30|4:30| Session 4: Hidden Markov Models (Paul Wu)|
 |4:30|5:00| Wrap-up|
 
