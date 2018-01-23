@@ -1,27 +1,23 @@
 The following is a draft programme only, please check back soon for updated details.   
 
-### day 1: Short course 
-(TBC)   
-#### Stream 1:  Introduction to Data Analytics in R - Tidyverse   
-
+### day 1: Short Course - Modern Methods in Sports Statistics   
+details coming 
 | Start | End | Activity |    
 | :---- |:---- |:------- |       
-| 9:00 | 12:00 | Tutorial |   
-|12:00 |12:45| Lunch Break |   
-|12:45 |15:00| Tutorial |  
-|17:00|19:00|Keynote Speaker, (coach, manager or sports scientist that uses stats) light refreshment & networking|
+| 8:30| 8:45 | Introduction (Kerrie Mengersen)|
+|8:45|9:45 | Session 1: Overview of Modern Statistical Methods in Sport (Kerrie Mengersen)|
+|9:45|10:15| Quick overview of traditional methods - linear regression & hypothesis Testing |
+|10:15|10:45| R tutorial|
+|10:45| 11:00| Morning Tea| 
+|11:00|12:30| session 2: Clustering and tree based methods (Kerrie Mengersen)|
+|||Practice in R|
+|12:30 |1:30| Lunch |
+|1:30|3:00| Session 3: Hierarchical Models (Chris Drovandi)|
+||| Practical Session|
+|3:30|4:30| Session 4: Hidden Markov Models (Paul Wu)|
+|4:30|5:00| Wrap-up|
 
-#### Stream 2: Overview of new methods for sports research - (TBC neural networks, Decision trees, machine learning & Bayesian methods)   
-
-| Start | End | Activity |    
-| :---- |:---- |:------- |       
-| 9:00 | 12:00 | Tutorial |   
-|12:00 |12:45| Lunch Break |   
-|12:45 |15:00| Tutorial |  
-|17:00|19:00|Keynote Speaker, (coach, manager or sports scientist that uses stats) light refreshment & networking|
-
-
-### Day 2: Seminar & Collaborative Workshop
+### Day 2: 
     
 AIM: To share cutting edge methods in resilience research and explore challenges and current gaps in this area.     
 
