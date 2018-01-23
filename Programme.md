@@ -6,16 +6,16 @@ details coming
 | Start | End | Activity |    
 | :---- |:---- |:------- |       
 | 8:30| 8:45 | Introduction (Kerrie Mengersen)|
-|8:45|9:45 | Session 1: Overview of Modern Statistical Methods in Sport (Kerrie Mengersen)|
+|8:45|9:45 | SESSION 1: Overview of modern statistical methods in Sport (Kerrie Mengersen)|
 |9:45|10:15| Quick overview of traditional methods - linear regression & hypothesis Testing |
 |10:15|10:45| R tutorial|
-|10:45| 11:00| Morning Tea| 
-|11:00|12:30| session 2: Clustering and tree based methods (Kerrie Mengersen)|
+|10:45| 11:00| Morning tea| 
+|11:00|12:30| SESSION 2: Clustering and tree based methods (Kerrie Mengersen)|
 |||Practice in R|
 |12:30 |1:30| Lunch |
-|1:30|3:00| Session 3: Hierarchical Models (Chris Drovandi)|
+|1:30|3:00| SESSION 3: Hierarchical models (Chris Drovandi)|
 ||| Practice in R|
-|3:30|4:30| Session 4: Hidden Markov Models (Paul Wu)|
+|3:30|4:30| SESSION 4: Hidden markov models (Paul Wu)|
 |4:30|5:00| Wrap-up|
 
 ### Day 2: 
@@ -28,19 +28,19 @@ AIM: To share cutting edge methods in resilience research and explore challenges
 |9:00| 9:30 |Overview of objective for the day - Resilience and Funding |
 |9:30|10:30|SESSION 1: methods for n = 1 
 |||Pres 1: Example of current best practice|
-|||Pres 2: Current Challenges |
-|||Group Discussion: Opportunities & Challenges| 
-|10:30|11:00|Morning Tea|
+|||Pres 2: Current challenges |
+|||Group Discussion: Opportunities & challenges| 
+|10:30|11:00|Morning tea|
 |11:00|12:15|SESSION 2: methods for  n > 10 |
 |||Pres 1: Example of current best practice|
-|||Pres 2: Current Challenges |
-|||Group Discussion: Opportunities & Challenges|
+|||Pres 2: Current challenges |
+|||Group Discussion: Opportunities & challenges|
 |12:15|1:15|Lunch||
 |1:15|2:30|SESSION 3: methods for n = big|
 |||Pres 1: Example of current best practice|
-|||Pres 2: Current Challenges |
-|||Group Discussion: Opportunities & Challenges|
-|2:30|3:00| Afternoon Tea|
+|||Pres 2: Current challenges |
+|||Group Discussion: Opportunities & challenges|
+|2:30|3:00| Afternoon tea|
 |3:00|4:00| Special Interest Group: Pushing forward with ARC application - Enhancing the performance and resilience of sportspeople. |
 
 
