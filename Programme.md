@@ -1,6 +1,8 @@
 The following is a draft programme only, please check back soon for updated details.   
 
-### day 1: Short Course - Modern Methods in Sports Statistics   
+### Day 0: Introduction to R - see details [here](https://www.eventbrite.com/e/introduction-to-r-and-the-tidyverse-tickets-42447158594) to register. 
+
+### Day 1: Short Course - Modern Methods in Sports Statistics   
 details coming   
 
 | Start | End | Activity |    
@@ -20,7 +22,7 @@ details coming
 
 ### Day 2: 
     
-AIM: To share cutting edge methods in resilience research and explore challenges and current gaps in this area.     
+AIM: To share cutting edge methods in resilience research and explore research challenges and opportunities.
 
 | Start | End     | Activity    |
 | :---- | :------ | :----------------------------------------------------------------------------|
@@ -36,7 +38,7 @@ AIM: To share cutting edge methods in resilience research and explore challenges
 |||Pres 2: Current challenges |
 |||Group Discussion: Opportunities & challenges|
 |12:15|1:15|Lunch||
-|1:15|2:30|SESSION 3: methods for n = big|
+|1:15|2:30|SESSION 3: methods for n = big data|
 |||Pres 1: Example of current best practice|
 |||Pres 2: Current challenges |
 |||Group Discussion: Opportunities & challenges|
