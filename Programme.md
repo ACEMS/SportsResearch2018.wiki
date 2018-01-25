@@ -7,8 +7,8 @@ details coming
 | :---- |:---- |:------- |       
 | 8:30| 8:45 | Introduction (Kerrie Mengersen)|
 |8:45|9:45 | SESSION 1: Overview of modern statistical methods in Sport (Kerrie Mengersen)|
-|9:45|10:15| Quick overview of traditional methods - linear regression & hypothesis Testing |
-|10:15|10:45| R tutorial|
+|9:45|10:45| Quick overview of traditional methods - linear regression & hypothesis Testing |
+||| R tutorial|
 |10:45| 11:00| Morning tea| 
 |11:00|12:30| SESSION 2: Clustering and tree based methods (Kerrie Mengersen)|
 |||Practice in R|
