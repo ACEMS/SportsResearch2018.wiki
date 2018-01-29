@@ -3,7 +3,7 @@ The following is a draft programme only, please check back soon for updated deta
 ### Day 0: Introduction to R 
 see details and registration [here](https://www.eventbrite.com/e/introduction-to-r-and-the-tidyverse-tickets-42447158594). This workshop is open to all ACEMS industry collaborators.  
 
-### Day 1: Short Course - Modern Methods in Sports Statistics   
+### Day 1: Short Course - Modern Methods in Sport Statistics   
 details coming   
 
 | Start | End | Activity |    
