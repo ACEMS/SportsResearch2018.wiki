@@ -28,7 +28,7 @@ AIM: To share cutting edge methods in resilience research and explore research c
 | Start | End     | Activity    |
 | :---- | :------ | :----------------------------------------------------------------------------|
 |8:45||Registration |
-|9:00| 9:30 |Overview of objective for the day - Resilience and Funding |
+|9:00| 9:30 |Overview of objective for the day - Performance, Resilience & Funding |
 |9:30|10:30|SESSION 1: methods for n = 1 
 |||Pres 1: Example of current best practice|
 |||Pres 2: Current challenges |
