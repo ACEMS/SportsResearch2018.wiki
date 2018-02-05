@@ -30,17 +30,17 @@ AIM: To share cutting edge methods in resilience research and explore research c
 |8:45||Registration |
 |9:00| 9:30 |Overview of objective for the day - Performance, Resilience & Funding |
 |9:30|10:30|SESSION 1: methods for n = 1 
-|||Pres 1: Example of current best practice|
+|||Pres 1: Example of current practice|
 |||Pres 2: Current challenges |
 |||Group Discussion: Opportunities & challenges| 
 |10:30|11:00|Morning tea|
 |11:00|12:15|SESSION 2: methods for Diverse Data (n > 10) |
-|||Pres 1: Example of current best practice|
+|||Pres 1: Example of current practice|
 |||Pres 2: Current challenges |
 |||Group Discussion: Opportunities & challenges|
 |12:15|1:15|Lunch||
 |1:15|2:30|SESSION 3: methods for n = big data|
-|||Pres 1: Example of current best practice|
+|||Pres 1: Example of current practice|
 |||Pres 2: Current challenges |
 |||Group Discussion: Opportunities & challenges|
 |2:30|3:00| Afternoon tea|
