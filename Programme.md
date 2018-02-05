@@ -18,6 +18,7 @@ see details and registration [here](https://www.eventbrite.com/e/introduction-to
 |1:30|3:00| SESSION 3: Hierarchical models (Chris Drovandi)|
 ||| Practice in R|
 |3:30|4:30| SESSION 4: Hidden markov models (Paul Wu)|
+|||Practice in R - time permitting|
 |4:30|5:00| Wrap-up|
 
 ### Day 2: 
