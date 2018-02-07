@@ -8,7 +8,7 @@ see details and registration [here](https://www.eventbrite.com/e/introduction-to
 | Start | End | Activity |    
 | :---- |:---- |:------- |       
 | 8:30| 8:45 | Introduction (Kerrie Mengersen)|
-|8:45|9:45 | SESSION 1: Overview of modern statistical methods in Sport (Kerrie Mengersen)|
+|8:45|9:45 | SESSION 1: Overview of modern statistical methods in Sport Science Research (Kerrie Mengersen, Marijke Walvaert, David Pyne)|
 |9:45|10:45| Quick overview of traditional methods - linear regression & hypothesis Testing |
 ||| R tutorial|
 |10:45| 11:00| Morning tea| 
@@ -28,7 +28,7 @@ AIM: To share cutting edge methods in resilience research and explore research c
 | Start | End     | Activity    |
 | :---- | :------ | :----------------------------------------------------------------------------|
 |8:45||Registration |
-|9:00| 9:30 |Overview of objective for the day - Performance, Resilience & Funding |
+|9:00| 9:30 |Overview of objective for the day - Performance, Resilience & Funding (David Pyne & Kerrie Mengersen) |
 |9:30|10:30|SESSION 1: methods for n = 1 
 |||Pres 1: Example of current practice|
 |||Pres 2: Current challenges |
