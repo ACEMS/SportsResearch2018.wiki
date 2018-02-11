@@ -33,8 +33,8 @@ AIM: To share cutting edge methods in resilience research and explore research c
 |||Pres 2: Current challenges |
 |||Group Discussion: Opportunities & challenges| 
 |10:30|11:00|Morning tea|
-|11:00|12:15|SESSION 2: methods for Diverse Data (n > 10) |
-|||Pres 1: Example of current practice|
+|11:00|12:15|SESSION 2: Methods for Diverse Data (n > 10) |
+|||Pres 1: Diversity of sport science data: Random small examples [Marijke Welvaert](https://researchprofiles.canberra.edu.au/en/persons/marijke-welvaert)|
 |||Pres 2: Current challenges |
 |||Group Discussion: Opportunities & challenges|
 |12:15|1:15|Lunch||
