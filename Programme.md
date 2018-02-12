@@ -33,7 +33,7 @@ AIM: To share cutting edge methods in resilience research and explore research c
 |9:00| 9:30 |Overview of objective for the day - Performance, Resilience & Funding (David Pyne & Kerrie Mengersen) |
 |9:30|10:30|SESSION 1: methods for n = 1 
 |||Pres 1: Title TBC (James McGree)|
-|||Pres 2: Current challenges |
+|||Pres 2: Title TBC (Lachlan Mitchell)|
 |||Group Discussion: Opportunities & challenges| 
 |10:30|11:00|Morning tea|
 |11:00|12:15|SESSION 2: Methods for Diverse Data (n > 10) |
