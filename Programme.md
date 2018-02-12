@@ -37,13 +37,13 @@ AIM: To share cutting edge methods in resilience research and explore research c
 |||Group Discussion: Opportunities & challenges| 
 |10:30|11:00|Morning tea|
 |11:00|12:15|SESSION 2: Methods for Diverse Data (n > 10) |
-|||Pres 1: Diversity of sport science data: Random small examples ([Marijke Welvaert](https://researchprofiles.canberra.edu.au/en/persons/marijke-welvaert))|
+|||Pres 1: Diversity of Sport Science Data: Random Small Examples ([Marijke Welvaert](https://researchprofiles.canberra.edu.au/en/persons/marijke-welvaert))|
 |||Pres 2: Title TBC [Paul Wu](https://acems.org.au/our-people/paul-wu) |
 |||Pres 3: QAS|
 |||Group Discussion: Opportunities & challenges|
 |12:15|1:15|Lunch||
 |1:15|2:30|SESSION 3: methods for n = big data|
-|||Pres 1: Fusion Sport|
+|||Pres 1: Current modern applications|
 |||Pres 2: Title TBC [Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen) |
 |||Group Discussion: Opportunities & challenges|
 |2:30|3:00| Afternoon tea|
