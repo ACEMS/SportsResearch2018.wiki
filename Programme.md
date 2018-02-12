@@ -44,7 +44,7 @@ AIM: To share cutting edge methods in resilience research and explore research c
 |12:15|1:15|Lunch||
 |1:15|2:30|SESSION 3: methods for n = big data|
 |||Pres 1: Fusion Sport|
-|||Pres 2: Current challenges |
+|||Pres 2: Title TBC (Kerrie Mengersen) |
 |||Group Discussion: Opportunities & challenges|
 |2:30|3:00| Afternoon tea|
 |3:00|4:00| Special Interest Group: Pushing forward with ARC application - Enhancing the performance and resilience of sportspeople. |
