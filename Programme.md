@@ -47,7 +47,7 @@ AIM: To share cutting edge methods in resilience research and explore research c
 |||Pres 2: Title TBC (Kerrie Mengersen) |
 |||Group Discussion: Opportunities & challenges|
 |2:30|3:00| Afternoon tea|
-|3:00|4:00| Special Interest Group: Pushing forward with ARC application - Enhancing the performance and resilience of sportspeople. |
+|3:00|4:00| Special Interest Group: Pushing forward with ARC application - Enhancing the performance and resilience of sportspeople (Lead by David Pyne & Kerrie Mengersen).|
 
 
 
