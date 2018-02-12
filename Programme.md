@@ -8,17 +8,17 @@ see details and registration [here](https://www.eventbrite.com/e/introduction-to
 
 | Start | End | Activity |    
 | :---- |:---- |:------- |       
-| 8:30| 8:45 | Introduction [Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen)|
-|8:45|9:45 | SESSION 1: Overview of modern statistical methods in Sport Science Research [Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen), [Marijke Walvaert](https://researchprofiles.canberra.edu.au/en/persons/marijke-welvaert), [David Pyne](https://researchprofiles.canberra.edu.au/en/persons/david-pyne)|
+| 8:30| 8:45 | Introduction ([Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen))|
+|8:45|9:45 | SESSION 1: Overview of modern statistical methods in Sport Science Research ([Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen), [Marijke Walvaert](https://researchprofiles.canberra.edu.au/en/persons/marijke-welvaert), [David Pyne](https://researchprofiles.canberra.edu.au/en/persons/david-pyne))|
 |9:45|10:45| Quick overview of traditional methods - linear regression & hypothesis Testing |
 ||| R tutorial|
 |10:45| 11:00| Morning tea| 
-|11:00|12:30| SESSION 2: Clustering and tree based methods [Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen)|
+|11:00|12:30| SESSION 2: Clustering and tree based methods ([Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen))|
 |||Practice in R|
 |12:30 |1:30| Lunch |
-|1:30|3:00| SESSION 3: Hierarchical models [Chris Drovandi](https://acems.org.au/our-people/christopher-drovandi)|
+|1:30|3:00| SESSION 3: Hierarchical models ([Chris Drovandi](https://acems.org.au/our-people/christopher-drovandi))|
 ||| Practice in R|
-|3:30|4:30| SESSION 4: Hidden markov models [Paul Wu](https://acems.org.au/our-people/paul-wu)|
+|3:30|4:30| SESSION 4: Hidden markov models ([Paul Wu](https://acems.org.au/our-people/paul-wu))|
 |||Practice in R - time permitting|
 |4:30|5:00| Wrap-up|
 
