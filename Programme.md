@@ -33,8 +33,8 @@ AIM: To share cutting edge methods in resilience research and explore research c
 |8:45||Registration |
 |9:00| 9:30 |Overview of Objective for the Day - Performance, Resilience & Funding (Jeff Greenhill - QAS, [David Pyne](https://researchprofiles.canberra.edu.au/en/persons/david-pyne) - AIS/Uni Canberra & [Paul Wu](https://acems.org.au/our-people/paul-wu) - ACEMS/QUT|
 |9:30|10:30|SESSION 1: methods for n = 1 
-|||Pres 1: Title TBC [James McGree](https://acems.org.au/our-people/james-mcgree)|
-|||Pres 2: Title TBC [Lachlan Mitchell](https://twitter.com/lachmitchell?lang=en)|
+|||Pres 1: Title TBC ([James McGree](https://acems.org.au/our-people/james-mcgree))|
+|||Pres 2: Title TBC ([Lachlan Mitchell](https://twitter.com/lachmitchell?lang=en))|
 |||Group Discussion: Opportunities & challenges| 
 |10:30|11:00|Morning tea|
 |11:00|12:15|SESSION 2: Methods for Diverse Data (n > 10) |
