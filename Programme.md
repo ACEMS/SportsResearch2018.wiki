@@ -13,12 +13,13 @@ see details and registration [here](https://www.eventbrite.com/e/introduction-to
 |9:45|10:45| Quick Overview of Traditional Methods - linear regression & hypothesis Testing |
 ||| R tutorial|
 |10:45| 11:00| Morning Tea| 
-|11:00|12:30| SESSION 2: Clustering and Tree Based Methods ([Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen))|
+|11:00|12:00| SESSION 2: Clustering and Tree Based Methods ([Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen))|
 |||Practice in R|
-|12:30 |1:30| Lunch |
-|1:30|3:00| SESSION 3: Hierarchical Models ([Chris Drovandi](https://acems.org.au/our-people/christopher-drovandi))|
+|12:00 |1:00| Lunch |
+|1:00|2:30| SESSION 3: Hierarchical Models ([Chris Drovandi](https://acems.org.au/our-people/christopher-drovandi))|
 ||| Practice in R|
-|3:30|4:30| SESSION 4: Hidden Markov Models ([Paul Wu](https://acems.org.au/our-people/paul-wu))|
+|2:30|3:00|Afternoon Tea| 
+|3:00|4:30| SESSION 4: Hidden Markov Models ([Paul Wu](https://acems.org.au/our-people/paul-wu))|
 |||Practice in R - time permitting|
 |4:30|5:00| Wrap-up|
 
