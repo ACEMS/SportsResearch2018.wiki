@@ -45,7 +45,7 @@ AIM: To share cutting edge methods in resilience research and explore research c
 |12:15|1:15|Lunch||
 |1:15|2:30|SESSION 3: Methods for n = Big Data|
 |||Pres 1: Current Modern Applications|
-|||Pres 2: Title TBC [Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen) |
+|||Pres 2: Statistical Machine Learning (SML) Methods for Big Data [Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen) |
 |||Group Discussion: Opportunities & Challenges|
 |2:30|3:00| Afternoon Tea|
 |3:00|4:00| Special Interest Group: Pushing Forward with ARC Application - Enhancing the Performance and Resilience of Sportspeople (Lead by [David Pyne](https://researchprofiles.canberra.edu.au/en/persons/david-pyne) & [Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen)).|
