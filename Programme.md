@@ -20,7 +20,7 @@ see details and registration [here](https://www.eventbrite.com/e/introduction-to
 ||| Practice in R|
 |2:30|3:00|Afternoon Tea| 
 |3:00|4:30| SESSION 4: Hidden Markov Models ([Paul Wu](https://acems.org.au/our-people/paul-wu))|
-|||Practice in R - time permitting|
+|||Practice in R|
 |4:30|5:00| Wrap-up|
 
 ### Day 2: 
