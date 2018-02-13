@@ -31,7 +31,7 @@ AIM: To share cutting edge methods in resilience research and explore research c
 | Start | End     | Activity    |
 | :---- | :------ | :----------------------------------------------------------------------------|
 |8:45||Registration |
-|9:00| 9:30 |Overview of Objective for the Day - Performance, Resilience & Funding ([David Pyne](https://researchprofiles.canberra.edu.au/en/persons/david-pyne) & [Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen)) |
+|9:00| 9:30 |Overview of Objective for the Day - Performance, Resilience & Funding ([David Pyne](https://researchprofiles.canberra.edu.au/en/persons/david-pyne) & Paul Wu) |
 |9:30|10:30|SESSION 1: methods for n = 1 
 |||Pres 1: Title TBC [James McGree](https://acems.org.au/our-people/james-mcgree)|
 |||Pres 2: Title TBC [Lachlan Mitchell](https://twitter.com/lachmitchell?lang=en)|
