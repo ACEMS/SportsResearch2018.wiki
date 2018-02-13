@@ -1,7 +1,7 @@
 
 ### Day 0: Introduction to R 
 #### Wednesday, February 21st.
-see details and registration [here](https://www.eventbrite.com/e/introduction-to-r-and-the-tidyverse-tickets-42447158594). This workshop is open to all ACEMS industry collaborators.  
+See details and registration [here](https://www.eventbrite.com/e/introduction-to-r-and-the-tidyverse-tickets-42447158594). This workshop is open to all ACEMS industry collaborators.  
 
 ### Day 1: Short Course - Modern Methods in Sport Statistics  
 #### Thursday, February 22nd.  
