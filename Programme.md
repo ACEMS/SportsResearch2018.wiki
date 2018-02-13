@@ -48,7 +48,7 @@ AIM: To share cutting edge methods in resilience research and explore research c
 |||Pres 2: Statistical Machine Learning (SML) Methods for Big Data [Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen) |
 |||Group Discussion: Opportunities & Challenges|
 |2:30|3:00| Afternoon Tea|
-|3:00|4:00| Special Interest Group: Pushing Forward with ARC Application - Enhancing the Performance and Resilience of Sportspeople (Lead by [David Pyne](https://researchprofiles.canberra.edu.au/en/persons/david-pyne) & [Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen)).|
+|3:00|4:00| Special Interest Group: Pushing Forward with ARC Application - Enhancing the Performance and Resilience of Sportspeople (Lead by Jeff Greenhil, [David Pyne](https://researchprofiles.canberra.edu.au/en/persons/david-pyne), Paul Wu & [Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen)).|
 
 
 
