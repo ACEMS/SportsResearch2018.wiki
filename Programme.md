@@ -10,7 +10,7 @@ See details and registration [here](https://www.eventbrite.com/e/introduction-to
 | :---- |:---- |:------- |       
 | 8:30| 8:45 | Introduction ([Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen))|
 |8:45|9:45 | SESSION 1: Overview of Modern Statistical Methods in Sport Science Research ([Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen)- ACEMS/QUT, [Marijke Walvaert](https://researchprofiles.canberra.edu.au/en/persons/marijke-welvaert) - University of Canberra/AIS, [David Pyne](https://researchprofiles.canberra.edu.au/en/persons/david-pyne)- University of Canberra/AIS)|
-|9:45|10:45| Quick Overview of Traditional Methods - linear regression & hypothesis Testing ([Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen)- ACEMS/QUT) |
+|9:45|10:45| Quick Overview of Traditional Methods - linear regression & hypothesis Testing ([Marijke Walvaert]() - ACEMS/QUT) |
 ||| Practice in R |
 |10:45| 11:00| Morning Tea| 
 |11:00|12:00| SESSION 2: Clustering and Tree Based Methods ([Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen)- ACEMS/QUT)|
