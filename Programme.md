@@ -39,7 +39,7 @@ AIM: To share cutting edge methods in resilience research and explore research c
 |10:30|11:00|Morning tea|
 |11:00|12:15|SESSION 2: Methods for Diverse Data (n > 10) |
 |||Pres 1: Diversity of Sport Science Data: random small examples ([Marijke Welvaert](https://researchprofiles.canberra.edu.au/en/persons/marijke-welvaert))|
-|||Pres 2: Title TBC ([Paul Wu](https://acems.org.au/our-people/paul-wu)) |
+|||Pres 2: Integrating diverse data into a whole-of-systems model: a resilience and Bayesian network case study ([Paul Wu](https://acems.org.au/our-people/paul-wu)) |
 |||Pres 3: QAS|
 |||Group Discussion: Opportunities & Challenges|
 |12:15|1:15|Lunch||
