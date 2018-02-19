@@ -1,7 +1,7 @@
 For those attending the Short Course on Wednesday, please see below a few articles for you to review prior to the workshop. It is not essential that you have grasped all his material in its entirety, but these will be case studies that we discuss on the day. These case studies have also been emailed in case you have trouble accessing them.   
 
 ## Session 1 - Overview of Modern Methods 
-Reading - nil 
+Reading/case studies - nil 
 
 ## Session 2 - Clustering and Tree Based Methods    
 Reading/Case Studies -   
@@ -24,10 +24,10 @@ This file will also be available on the day through a USB if you have trouble do
 --->
 
 ## Session 3 - Hierarchical Models   
-Reading -   
+Reading/Case Studies -   
 1.[What the stats say: is Steve Smith the second-best Australian cricket batsman ever?](https://theconversation.com/what-the-stats-say-is-steve-smith-the-second-best-australian-cricket-batsman-ever-89773)
 2.[Developmental trends in the energy cost of physical activities performed by youth](https://eprints.qut.edu.au/101409/)
 
 ## Session 4 - Hidden Markov Models 
-Reading - TBC 
+Reading/Case Studies - TBC 
  
