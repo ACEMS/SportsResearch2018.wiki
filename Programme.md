@@ -13,13 +13,13 @@ See details and registration [here](https://www.eventbrite.com/e/introduction-to
 |9:45|10:45| Quick Overview of Traditional Methods - linear regression & hypothesis testing ([Marijke Walvaert]() - ACEMS/QUT) |
 ||| Practice in R |
 |10:45| 11:00| Morning Tea| 
-|11:00|12:00| SESSION 2: Clustering and Tree Based Methods ([Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen)- ACEMS/QUT)|
+|11:00|12:00| SESSION 2: Clustering and Tree Based Methods ([Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen)- ACEMS/QUT)[Case Studies](https://github.com/ACEMS/SportsResearch2018/wiki/Short-Course---Case-Studies)|
 |||Practice in R|
 |12:00 |1:00| Lunch |
-|1:00|2:30| SESSION 3: Hierarchical Models ([Chris Drovandi](https://acems.org.au/our-people/christopher-drovandi)- QUT/ACEMS)|
+|1:00|2:30| SESSION 3: Hierarchical Models ([Chris Drovandi](https://acems.org.au/our-people/christopher-drovandi)- QUT/ACEMS)[Case Studies](https://github.com/ACEMS/SportsResearch2018/wiki/Short-Course---Case-Studies)|
 ||| Practice in R|
 |2:30|3:00|Afternoon Tea| 
-|3:00|4:30| SESSION 4: Hidden Markov Models ([Paul Wu](https://acems.org.au/our-people/paul-wu)- QUT/ACEMS)|
+|3:00|4:30| SESSION 4: Hidden Markov Models ([Paul Wu](https://acems.org.au/our-people/paul-wu)- QUT/ACEMS)[Case Studies](https://github.com/ACEMS/SportsResearch2018/wiki/Short-Course---Case-Studies)|
 |||Practice in R|
 |4:30|5:00| Wrap-up|
 
