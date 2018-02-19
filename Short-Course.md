@@ -1,4 +1,4 @@
-For those attending the Short Course on Wednesday, we have prepare some pre-reading material for you to review prior to the workshop. It is not essential that you have grasped all his material in its entirety, but we will be working through the methods presented in the following resources. 
+For those attending the Short Course on Wednesday, please see below a few articles for you to review prior to the workshop. It is not essential that you have grasped all his material in its entirety, but these will be case studies that we discuss on the day. These case studies have also been emailed in case you have trouble accessing them.   
 
 ## Session 1 - Overview of Modern Methods 
 Reading - nil 
@@ -9,7 +9,7 @@ Reading/Case Studies -
 2. [The use of classification and regression tree when classifying winning and losing basketball teams](https://www.researchgate.net/publication/315654528_The_use_of_classification_and_regression_tree_when_classifying_winning_and_losing_basketball_teams)   
 These articles has also been emailed to all workshops participants. 
  
-Rpackages used on the day:    
+R packages used on the day:    
 ``` {r}
 install.packages("dplyr")
 library(dplyr)
