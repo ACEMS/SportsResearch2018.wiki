@@ -4,7 +4,10 @@ For those attending the Short Course on Wednesday, we have prepare some pre-read
 Reading - nil 
 
 ### Session 2 - Clustering and Tree Based Methods    
-Reading - 
+Reading -   
+1.    
+2. 
+ 
 Rpackages: 
 ``` {r}
 install.packages("dplyr")
@@ -14,6 +17,8 @@ library(rpart.plot)
 install.packages("gbm")
 library(bgm)
 ```
+Data  - [NFLPlaybyPlay2015.csv]( https://github.com/timtrice/datasets/blob/master/nflplaybyplay2015/NFLPlaybyPlay2015.csv)   
+This file will also be available on the day through a USB if you have trouble downloading it.    
 
 ### Session 3 - Hierarchical Models   
 Reading - 
