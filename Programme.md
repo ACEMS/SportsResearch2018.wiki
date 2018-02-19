@@ -44,7 +44,7 @@ AIM: To share cutting edge methods in resilience research and explore research c
 |||Group Discussion: Opportunities & Challenges|
 |12:15|1:15|Lunch||
 |1:15|2:30|SESSION 3: Other Methods|
-|||Pres 1: Current Modern Applications|
+|||Pres 1: methods for Big Data ([Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen)|
 |||Pres 2: [Christopher Drovandi](http://staff.qut.edu.au/staff/drovandi/)|
 |||Group Discussion: Opportunities & Challenges|
 |2:30|3:00| Afternoon Tea|
