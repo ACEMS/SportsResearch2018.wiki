@@ -4,11 +4,12 @@ For those attending the Short Course on Wednesday, we have prepare some pre-read
 Reading - nil 
 
 ### Session 2 - Clustering and Tree Based Methods    
-Reading -   
-1.    
-2. 
+Reading/Case Studies -   
+1. [Age of Peak Performance in Olympic Sports: A comparative research among disciplines](https://www.jhse.ua.es/article/view/9420)     
+2. [The use of classification and regression tree when classifying winning and losing basketball teams](https://www.researchgate.net/publication/315654528_The_use_of_classification_and_regression_tree_when_classifying_winning_and_losing_basketball_teams)   
+These articles has also been emailed to all workshops participants. 
  
-Rpackages: 
+Rpackages used on the day:    
 ``` {r}
 install.packages("dplyr")
 library(dplyr)
@@ -21,7 +22,8 @@ Data  - [NFLPlaybyPlay2015.csv]( https://github.com/timtrice/datasets/blob/maste
 This file will also be available on the day through a USB if you have trouble downloading it.    
 
 ### Session 3 - Hierarchical Models   
-Reading - 
+Reading -   
+ 
 
 ## Session 4 - Hidden Markov Models 
 Reading - TBC 
