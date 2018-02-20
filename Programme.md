@@ -46,8 +46,9 @@ AIM: To share cutting edge methods in resilience research and explore research c
 |1:15|2:30|SESSION 3: Other Methods|
 |||Pres 1: Methods for Big Data ([Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen)|
 |||Pres 2: [Christopher Drovandi](http://staff.qut.edu.au/staff/drovandi/)|
-|||Pres 4: Computer Vision and Performance Analysis (Simon Denman)|
-|||Pres 3: Examples of new analytics methods in Sports Science (Jeff Greenhill, David Pyne)|
+|||Pres 3: Computer Vision and Performance Analysis (Simon Denman)|
+|||Pres 4: Title TBC: [Brodie Lawson](https://acems.org.au/our-people/brodie-lawson) (ACEMS)|
+|||Pres 5: Examples of new analytics methods in Sports Science (Jeff Greenhill, David Pyne)|
 |||Group Discussion: Ideas for New Opportunities |
 |2:30|3:00| Afternoon Tea|
 |3:00|4:00| Special Interest Group: Pushing Forward with ARC Application - Enhancing the Performance and Resilience of Sportspeople (Lead by Jeff Greenhil, [David Pyne](https://researchprofiles.canberra.edu.au/en/persons/david-pyne), Paul Wu, Chris Drovandi & [Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen)).|
