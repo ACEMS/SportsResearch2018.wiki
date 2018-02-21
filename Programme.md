@@ -10,7 +10,7 @@ See details and registration [here](https://www.eventbrite.com/e/introduction-to
 | :---- |:---- |:------- |       
 | 8:30| 8:45 | Introduction ([Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen))|
 |8:45|9:45 | SESSION 1: Overview of Modern Statistical Methods in Sport Science Research ([David Pyne](https://researchprofiles.canberra.edu.au/en/persons/david-pyne)- University of Canberra/AIS, [Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen)- ACEMS/QUT)|
-|9:45|10:45| Quick Overview of Traditional Methods - linear regression & hypothesis testing ([Marijke Walvaert]() - ACEMS/QUT) |
+|9:45|10:45| Quick Overview of Traditional Methods - linear regression & hypothesis testing (Marijke Welvaert (UCRISE/AIS)) |
 ||| Practice in R |
 |10:45| 11:00| Morning Tea| 
 |11:00|12:00| SESSION 2: Clustering and Tree Based Methods ([Kerrie Mengersen](https://acems.org.au/our-people/kerrie-mengersen)- ACEMS/QUT)[Case Studies](https://github.com/ACEMS/SportsResearch2018/wiki/Short-Course---Case-Studies)|
@@ -38,7 +38,7 @@ AIM: To share cutting edge methods in resilience research and explore research c
 |||Group Discussion: Opportunities & challenges| 
 |10:30|11:00|Morning tea|
 |11:00|12:15|SESSION 2: Methods for Diverse Data (n > 10) |
-|||Pres 1: Diversity of Sport Science Data: random small examples ([Marijke Welvaert](https://researchprofiles.canberra.edu.au/en/persons/marijke-welvaert))|
+|||Pres 1: Diversity of Sport Science Data: random small examples ([Marijke Welvaert](https://researchprofiles.canberra.edu.au/en/persons/marijke-welvaert) -(UCRISE/AIS))|
 |||Pres 2: Integrating diverse data into a whole-of-systems model: a resilience and Bayesian network case study ([Paul Wu](https://acems.org.au/our-people/paul-wu)) |
 |||Pres 3: QAS - Jared Coleman-Stark|
 |||Group Discussion: Opportunities & Challenges|
